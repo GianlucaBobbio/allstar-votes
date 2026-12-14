@@ -42,6 +42,8 @@ h1{margin:0;font-weight:400;font-size:clamp(28px,5.5vh,64px);line-height:1;lette
 .ball{width:min(14vh,30vw);height:auto}
 @keyframes pop{from{transform:scale(.85);opacity:0}to{transform:none;opacity:1}}
 </style>
+<style>#ver{position:fixed;right:max(10px,env(safe-area-inset-right));bottom:max(6px,env(safe-area-inset-bottom));font:700 13px/1 system-ui,sans-serif;color:var(--ink);opacity:.18;pointer-events:none;z-index:2}</style>
+<div id="ver">v3</div>
 <div id="big" role="dialog" aria-modal="true" aria-label="Selected vote">
   <svg class="ball" viewBox="0 0 100 100" aria-hidden="true"><use href="#bb"/></svg>
   <div id="num"></div>
