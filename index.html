@@ -28,7 +28,7 @@ main{height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr);gap:4vh;pa
 #list button{font:inherit;color:var(--cream);background:var(--navy);border:3px solid var(--navy);border-radius:min(2.2vh,3vw);box-shadow:0 .45vh 0 var(--cream),0 .9vh 0 var(--edge);font-size:16px;line-height:1;padding:0;container-type:size;overflow:hidden;cursor:pointer;transition:transform .06s}
 #list button[data-n="10"]{color:var(--orange);border-color:var(--orange)}
 #list button:active,#list button.hit{transform:translateY(.45vh);box-shadow:0 .45vh 0 var(--edge);filter:brightness(1.25)}
-#list button span{display:block;font-size:min(128cqh,60cqw);transform:translateY(.031em)}
+#list button span{display:block;font-size:min(128cqh,60cqw);letter-spacing:-.02em;transform:translateY(.031em) scaleX(.87)}
 #list button:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
 @media (orientation:landscape){
   main{grid-template-rows:none;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:stretch;gap:5vw}
@@ -45,13 +45,13 @@ main{height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr);gap:4vh;pa
 #big{position:fixed;inset:0;display:none;align-items:center;justify-content:center;cursor:pointer;background:repeating-conic-gradient(from -5.625deg at 50% 50%,var(--ray) 0 11.25deg,var(--navy) 0 22.5deg)}
 #num.ten{color:var(--orange)}
 #big.on{display:flex;animation:pop .2s ease-out}
-#num{display:inline-block;white-space:nowrap;font-size:40vh;line-height:1;color:var(--cream);transform:translateY(.031em)}
+#num{display:inline-block;white-space:nowrap;font-size:40vh;line-height:1;letter-spacing:-.02em;color:var(--cream);transform:translateY(.031em) scaleX(.87)}
 @keyframes pop{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
 </style>
 <div id="big" role="dialog" aria-modal="true" aria-label="Voto elegido"><div id="num"></div></div>
 
 <style>#ver{position:fixed;right:max(10px,env(safe-area-inset-right));bottom:max(6px,env(safe-area-inset-bottom));font:700 13px/1 system-ui,sans-serif;color:var(--navy);opacity:.18;pointer-events:none;z-index:2}#big.on~#ver{color:var(--cream)}</style>
-<div id="ver">v9</div>
+<div id="ver">v10</div>
 
 <script>
 {
